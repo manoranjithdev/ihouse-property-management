@@ -2,3 +2,5 @@
 __pycache__/
 *.pyc
 .vscode/
+gui
+GUI_2.0.py
